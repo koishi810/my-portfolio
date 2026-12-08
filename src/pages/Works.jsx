@@ -18,16 +18,20 @@ const playProjects = [
 
 const playStyles = `
 .directory-page-works .directory-play .directory-results-title { position: relative; top: auto; margin-bottom: 32px; }
-.directory-play-content { position: relative; z-index: 5; margin: 0 clamp(20px, 7.1vw, 102.252px); max-width: 880px; color: #171717; padding: clamp(20px, 4vw, 52px); }
+.directory-play-content { position: relative; z-index: 5; margin: 0 clamp(20px, 7.1vw, 102.252px); max-width: 880px; color: #fff; mix-blend-mode: difference; padding: clamp(20px, 4vw, 52px); }
 .directory-play-content > p { margin: 0 0 clamp(24px, 4vw, 42px); font-size: 15px; line-height: 1.6; }
-.directory-play-content ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(23, 23, 23, 0.25); }
-.directory-play-content li { border-bottom: 1px solid rgba(23, 23, 23, 0.25); }
+.directory-play-content ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(255, 255, 255, 0.32); }
+.directory-play-content li { border-bottom: 1px solid rgba(255, 255, 255, 0.32); }
 .directory-play-content li a { min-height: 60px; padding: 12px 0; box-sizing: border-box; display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, 2.4fr) auto; align-items: baseline; gap: 6px 20px; text-decoration: none; color: inherit; }
 .directory-play-title { font-family: "Noto Serif JP", Georgia, serif; font-size: clamp(19px, 2.2vw, 28px); overflow-wrap: anywhere; }
-.directory-play-description { font-size: 14px; line-height: 1.6; color: #494747; }
+.directory-play-description { font-size: 14px; line-height: 1.6; }
 .directory-play-arrow { font-size: 17px; }
 .directory-play-content li a:hover .directory-play-title, .directory-play-content li a:focus-visible .directory-play-title { text-decoration: underline; text-underline-offset: .24em; }
-.directory-play-content li a:focus-visible { outline: 2px solid #171717; outline-offset: 3px; }
+.directory-play-content li a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media print, (forced-colors: active) {
+  .directory-play-content { color: CanvasText; mix-blend-mode: normal; }
+  .directory-play-content ul, .directory-play-content li { border-color: currentColor; }
+}
 @media (max-width: 700px) {
   .directory-play-content li a { grid-template-columns: minmax(0, 1fr) auto; }
   .directory-play-description { grid-column: 1; grid-row: 2; }

@@ -18,7 +18,7 @@ const playProjects = [
 
 const playStyles = `
 .directory-page-works .directory-play .directory-results-title { position: relative; top: auto; margin-bottom: 32px; }
-.directory-play-content { position: relative; z-index: 5; margin: 0 clamp(20px, 7.1vw, 102.252px); max-width: 880px; color: #171717; background: rgba(243, 242, 239, 0.56); padding: clamp(20px, 4vw, 52px); }
+.directory-play-content { position: relative; z-index: 5; margin: 0 clamp(20px, 7.1vw, 102.252px); max-width: 880px; color: #171717; padding: clamp(20px, 4vw, 52px); }
 .directory-play-content > p { margin: 0 0 clamp(24px, 4vw, 42px); font-size: 15px; line-height: 1.6; }
 .directory-play-content ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid rgba(23, 23, 23, 0.25); }
 .directory-play-content li { border-bottom: 1px solid rgba(23, 23, 23, 0.25); }
